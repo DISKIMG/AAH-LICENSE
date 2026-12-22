@@ -1,2 +1,3 @@
-# AAH-LICENSE
-AAH (Abandon All Hope) LICENSE
+# AAH (Abandon All Hope) LICENSE
+
+### Just read the LICENSE file

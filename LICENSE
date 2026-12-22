@@ -1,0 +1,62 @@
+Abandon All Hope License
+Copyright (c) <year> <owner>
+
+Permission is hereby granted, subject to strict compliance with all
+conditions below, to use, copy, modify, execute, deploy over a network,
+and redistribute this software in source or binary form:
+
+1. Source Code Redistribution. Any redistribution of source code must
+   retain the above copyright notice, this list of conditions, and the
+   disclaimer below.
+
+2. Binary Redistribution and Network Deployment. Any redistribution in
+   binary form or network deployment must reproduce the above copyright
+   notice, this list of conditions, and the disclaimer below in its
+   documentation and user interface, and must include the HTTP header
+   "X-AAH-Source: <url-to-source-code>" in every HTTP or API response.
+
+3. Reciprocal Source Availability. Any modified version that is shared
+   with or made accessible to third parties including internal use within
+   an organization must be licensed in its entirety under this same
+   License, with free, unrestricted public access to its complete source
+   code and build instructions.
+
+4. Mandatory Retention Period. The complete source code and all build
+   scripts must remain publicly downloadable at no charge over HTTP/HTTPS,
+   Git, or another widely available, unauthenticated protocol for at least
+   10 years following the final distribution or deployment.
+
+5. Renaming and Change Log. Every modified version must adopt a distinct
+   project name and maintain a plain text CHANGELOG file documenting the
+   date, author, and description of each modification.
+
+6. Compiled Distributions and Patches. Any distribution of compiled
+   binaries must include the exact, reproducible build environment
+   (including compiler versions, build flags, and dependency lockfiles),
+   distribute all modifications solely as separate patch files alongside
+   the unmodified original source code, and display this license notice
+   and the source URL upon startup or in its primary interface.
+
+7. Documentation and Public Notices. Any automated documentation, user
+   manual, or public web page describing a modified version must clearly
+   display the name of this License and a functioning link to its complete
+   source code.
+
+8. Symmetry, Permanence, and Non-Discrimination. These terms apply equally
+   to all parties, including the original authors; are perpetual and
+   irrevocable; and do not discriminate against any person, group, or
+   field of endeavor.
+
+9. Termination. Any failure to comply with conditions 1 through 8
+   automatically terminates all rights granted under this License until
+   such non-compliance is fully remedied.
+
+DISCLAIMER OF WARRANTY AND LIABILITY
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE,
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
